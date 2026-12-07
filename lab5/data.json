@@ -1,0 +1,21 @@
+{
+  "/top-films": {
+    "get": {
+      "data": [
+        { "id": 1, "title": "Человек-паук", "poster": "poster1.png", "rating": 5, "year": 2026 },
+        { "id": 2, "title": "Одиссея", "poster": "poster3.png", "rating": 5, "year": 2026 },
+        { "id": 3, "title": "Вот это драма!", "poster": "poster2.png", "rating": 4, "year": 2026 },
+        { "id": 4, "title": "Унесённые призраками", "poster": "poster4.png", "rating": 5, "year": 2001 },
+        { "id": 5, "title": "Драйв", "poster": "poster6.png", "rating": 2, "year": 2011 }
+      ]
+    }
+  },
+  "/signup": {
+    "post": {
+      "data": {
+        "status": "ok",
+        "message": "Пользователь зарегистрирован"
+      }
+    }
+  }
+}
